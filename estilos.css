@@ -439,6 +439,62 @@ h1 {
   white-space: nowrap;
 }
 
+.comparison h1 {
+  overflow-wrap: anywhere;
+}
+
+.comparison-body {
+  padding: clamp(0.85rem, 2vw, 1.2rem);
+}
+
+.comparison-table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: start;
+}
+
+.comparison-topic {
+  inline-size: 19%;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.comparison-table th {
+  background: #edf3fb;
+  color: var(--navy);
+}
+
+.comparison-table thead th {
+  background: #dce7f5;
+}
+
+.comparison-table p {
+  margin: 0;
+}
+
+.comparison-table .comparison-source {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.comparison-program {
+  display: none;
+}
+
+.comparison-note {
+  max-inline-size: 75ch;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 @media (max-width: 44rem) {
   .intro,
   .tool-list,
@@ -453,6 +509,43 @@ h1 {
 
   .download-links {
     justify-self: start;
+  }
+}
+
+@media (max-width: 40rem) {
+  .comparison-table,
+  .comparison-table tbody,
+  .comparison-table tr,
+  .comparison-table th,
+  .comparison-table td {
+    display: block;
+  }
+
+  .comparison-table colgroup {
+    display: none;
+  }
+
+  .comparison-table thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .comparison-table tr + tr {
+    margin-top: 0.85rem;
+  }
+
+  .comparison-table td {
+    border-top: 0;
+  }
+
+  .comparison-program {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: var(--navy);
+    font-weight: bold;
   }
 }
 
