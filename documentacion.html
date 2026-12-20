@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Manual de Sticky en español. Aprende a preparar imágenes, crear planillas y preparar piezas en Corte de material.">
+  <meta name="description" content="Manual de Sticky en español. Prepara planillas, escanea el tapete ScanNCut por USB, alinea la hoja impresa y calibra el corte.">
   <title>Documentación · Sticky</title>
   <link rel="icon" href="img/sticky.ico" type="image/x-icon">
   <link rel="stylesheet" href="estilos.css">
@@ -45,6 +45,7 @@
           <li><a href="#estudio">Estudio de stickers</a></li>
           <li><a href="#planillas">Editor de planillas</a></li>
           <li><a href="#impresion-corte">Impresión y corte</a></li>
+          <li><a href="#scanncut">Impresión y corte con ScanNCut</a></li>
           <li><a href="#vinil">Corte de material</a></li>
           <li><a href="#biblioteca">Biblioteca de stickers</a></li>
           <li><a href="#documentos">Archivos y recuperación</a></li>
@@ -134,6 +135,7 @@
               <li>Consulta <strong>Archivo → Vista previa de impresión</strong> para comprobar la hoja. Imprime con <kbd>Ctrl+P</kbd> o usa <strong>Archivo → Exportar documento como PDF…</strong> para guardar el diseño imprimible.</li>
               <li>Para guardar los trazos, elige <strong>Exportar líneas de corte como SVG…</strong> o <strong>Exportar líneas de corte para ScanNCut (FCM)…</strong> en <strong>Archivo</strong>.</li>
             </ol>
+            <p>Para hacer coincidir los bordes con una hoja ya impresa, sigue el <a href="#scanncut">flujo de impresión y corte con ScanNCut</a> de Sticky 0.2.0.</p>
             <h3>LightBurn Camera Print &amp; Cut</h3>
             <p>Con los bordes ya generados en la página actual, elige <strong>Archivo → Exportar para LightBurn Camera Print &amp; Cut…</strong>. Obtendrás un SVG de corte y un PDF imprimible con las mismas marcas. Imprime ese PDF al 100&nbsp;% para conservar la escala de las marcas.</p>
           </div>
@@ -142,6 +144,84 @@
               <img class="screenshot-image" src="img/Sticky%20SC3.png" width="1227" height="1049" alt="Planilla de Sticky con los contornos exportados, abiertos en Brother CanvasWorkspace." loading="lazy">
             </a>
             <figcaption class="manual-caption">Los trazos de la planilla, exportados en FCM y abiertos en Brother CanvasWorkspace.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="panel" id="scanncut" aria-labelledby="titulo-scanncut">
+        <h2 class="panel-title" id="titulo-scanncut">Impresión y corte con ScanNCut</h2>
+        <div class="manual-section">
+          <div class="manual-copy">
+            <h3 id="escanear-tapete">Escanear el tapete por USB</h3>
+            <ol>
+              <li>Abre una planilla con el perfil <strong>Brother ScanNCut · 12 × 12 pulg.</strong>. <a href="#impresion-corte">Genera los bordes de corte</a> e imprime la página al 100&nbsp;% de escala.</li>
+              <li>Pega la hoja impresa al tapete y cárgalo en una ScanNCut compatible con el escaneo por cable. Conecta la máquina al equipo por USB y déjala en la pantalla <strong>Inicio</strong>.</li>
+              <li>En el Editor de planillas, abre <strong>Planilla → Crear FCM desde escaneo (PrtSc N Cut)…</strong>. En <strong>Identifica la página</strong>, selecciona la página impresa que pusiste en el tapete y pulsa <strong>Siguiente</strong>.</li>
+              <li>En <strong>Captura el escaneo</strong>, pulsa <strong>Escanear por cable USB…</strong>. Sticky muestra la captura a 200 ppp. Si el rectángulo no coincide con el área cuadriculada, pulsa <strong>Marcar tapete</strong> y arrastra para delimitarla. Pulsa <strong>Siguiente</strong>.</li>
+            </ol>
+            <p>Si el escaneo se interrumpe, revisa la pantalla de la ScanNCut antes de volver a intentarlo. Si ya tienes un escaneo del tapete, puedes cargarlo con <strong>Abrir imagen…</strong> o <strong>Importar memoria USB…</strong>.</p>
+          </div>
+          <figure class="screenshot" id="captura-escaneo-usb">
+            <!-- Sustituir el marcador por una captura con la ruta img/scanncut-escaneo-usb.png. -->
+            <div class="screenshot-placeholder">
+              <span class="picture-icon" aria-hidden="true"></span>
+              <span>Captura pendiente</span>
+            </div>
+            <figcaption class="manual-caption">Paso Captura el escaneo, con el botón Escanear por cable USB y la vista previa del tapete delimitado.</figcaption>
+          </figure>
+        </div>
+
+        <div class="manual-section">
+          <div class="manual-copy">
+            <h3 id="alinear-hoja">Alinear la hoja impresa</h3>
+            <ol>
+              <li>En <strong>Revisa la alineación</strong>, indica en <strong>Orientación</strong> cómo colocaste la hoja respecto a la página original. Si cambias la orientación, revisa de nuevo la coincidencia de los bordes.</li>
+              <li>Elige <strong>Hoja completa</strong> para ajustar todos los contornos como un grupo. Usa <strong>Ángulo</strong> para corregir la inclinación y <strong>Mover X</strong> y <strong>Mover Y</strong> para ajustar la posición en milímetros.</li>
+              <li>Si colocaste piezas sueltas en el tapete, elige <strong>Por recorte</strong>. Selecciona cada recorte en la vista previa, muévelo arrastrando o con las flechas y gíralo con el tirador circular o con <strong>Giro del recorte (°)</strong>.</li>
+              <li>Comprueba que las líneas rojas coincidan con las piezas impresas y queden dentro del área útil del tapete. Pulsa <strong>Guardar FCM…</strong>. Si la ScanNCut sigue conectada por USB, Sticky te ofrece enviarle el archivo.</li>
+            </ol>
+            <p>Si imprimiste con marcas de registro, activa <strong>Mostrar guías de registro</strong> y haz coincidir las L celestes con las negras del escaneo. La marca doble identifica la esquina superior izquierda de la página original.</p>
+            <p>Si los bordes coinciden en la vista previa y el corte físico sale desplazado, <a href="#calibrar-corte">calibra el corte</a> y vuelve a exportar el FCM.</p>
+          </div>
+          <div class="manual-figures">
+            <figure class="screenshot" id="captura-alineacion-hoja">
+              <!-- Sustituir el marcador por una captura con la ruta img/scanncut-alineacion-hoja.png. -->
+              <div class="screenshot-placeholder">
+                <span class="picture-icon" aria-hidden="true"></span>
+                <span>Captura pendiente</span>
+              </div>
+              <figcaption class="manual-caption">Modo Hoja completa, con los contornos rojos superpuestos a la impresión y los controles de orientación, ángulo y posición.</figcaption>
+            </figure>
+            <figure class="screenshot" id="captura-alineacion-recorte">
+              <!-- Sustituir el marcador por una captura con la ruta img/scanncut-alineacion-recorte.png. -->
+              <div class="screenshot-placeholder">
+                <span class="picture-icon" aria-hidden="true"></span>
+                <span>Captura pendiente</span>
+              </div>
+              <figcaption class="manual-caption">Modo Por recorte, con una pieza seleccionada y el tirador circular para girarla.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="manual-section">
+          <div class="manual-copy">
+            <h3 id="calibrar-corte">Calibrar el corte</h3>
+            <ol>
+              <li>Conecta la ScanNCut por USB. Carga el tapete Brother de 12 × 12 pulgadas con papel claro de descarte bien pegado y con el borde visible. Deja la máquina en <strong>Inicio</strong>.</li>
+              <li>En el Editor de planillas, abre <strong>Configuración → Asistente de compensación ScanNCut…</strong> y pulsa <strong>Escanear tapete</strong>.</li>
+              <li>Marca un rectángulo de al menos 55 × 55 mm sobre una zona libre del papel. Verifica que los tres cuadrados queden sobre el papel y pulsa <strong>Enviar cortes de prueba</strong>.</li>
+              <li>En la ScanNCut, recupera el diseño desde la computadora y corta los tres cuadrados. Retira únicamente los cuadrados, conserva el resto del papel pegado, vuelve a cargar el tapete y regresa a <strong>Inicio</strong>.</li>
+              <li>En Sticky, pulsa <strong>Escanear resultado</strong>. Revisa el desfase calculado en milímetros entre los cortes previstos en rojo y los huecos medidos en verde. Pulsa <strong>Guardar compensación</strong>.</li>
+            </ol>
+            <p>Cuando el escaneo del trabajo se toma por cable USB desde PrtSc N Cut, Sticky aplica la compensación guardada al guardar el FCM. Puedes ajustar ambos valores en <strong>Configuración → Compensación manual ScanNCut…</strong> o ponerlos en <strong>0 mm</strong> para desactivarla.</p>
+          </div>
+          <figure class="screenshot" id="captura-compensacion">
+            <!-- Sustituir el marcador por una captura con la ruta img/scanncut-compensacion.png. -->
+            <div class="screenshot-placeholder">
+              <span class="picture-icon" aria-hidden="true"></span>
+              <span>Captura pendiente</span>
+            </div>
+            <figcaption class="manual-caption">Resultado de la calibración, con los tres cortes de prueba y los valores de compensación horizontal y vertical.</figcaption>
           </figure>
         </div>
       </section>
