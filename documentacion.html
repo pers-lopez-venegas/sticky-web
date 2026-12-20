@@ -151,25 +151,43 @@
       <section class="panel" id="scanncut" aria-labelledby="titulo-scanncut">
         <h2 class="panel-title" id="titulo-scanncut">Impresión y corte con ScanNCut</h2>
         <p class="manual-reminder"><strong>Deja la ScanNCut en la pantalla Inicio antes de cada operación por USB desde Sticky.</strong> Compruébalo antes de cada escaneo, del envío del FCM y de cada paso de la calibración que use la máquina. Si recuperaste un diseño o hiciste un corte desde el panel de la ScanNCut, vuelve a <strong>Inicio</strong> antes de continuar en Sticky.</p>
-        <div class="manual-section">
+        <div class="manual-section manual-section-wide">
           <div class="manual-copy">
             <h3 id="escanear-tapete">Escanear el tapete por USB</h3>
             <ol>
               <li>Abre una planilla con el perfil <strong>Brother ScanNCut · 12 × 12 pulg.</strong>. <a href="#impresion-corte">Genera los bordes de corte</a> e imprime la página al 100&nbsp;% de escala.</li>
-              <li>Pega la hoja impresa al tapete y cárgalo en una ScanNCut compatible con el escaneo por cable. Conecta la máquina al equipo por USB y déjala en la pantalla <strong>Inicio</strong>.</li>
+              <li>Pega la hoja impresa al tapete y cárgalo en una ScanNCut compatible con el escaneo por cable. Conecta la máquina al equipo por USB y déjala en la <a href="#captura-inicio-scanncut">pantalla <strong>Inicio</strong></a>.</li>
               <li>En el Editor de planillas, abre <strong>Planilla → Crear FCM desde escaneo (PrtSc N Cut)…</strong>. En <strong>Identifica la página</strong>, selecciona la página impresa que pusiste en el tapete y pulsa <strong>Siguiente</strong>.</li>
               <li>Con la ScanNCut en <strong>Inicio</strong>, pulsa <strong>Escanear por cable USB…</strong> en <strong>Captura el escaneo</strong>. Sticky muestra la captura a 200 ppp. Si el rectángulo no coincide con el área cuadriculada, pulsa <strong>Marcar tapete</strong> y arrastra para delimitarla. Pulsa <strong>Siguiente</strong>.</li>
             </ol>
             <p>Si el escaneo se interrumpe, vuelve a <strong>Inicio</strong> en la ScanNCut antes de intentarlo de nuevo. Si ya tienes un escaneo del tapete, puedes cargarlo con <strong>Abrir imagen…</strong> o <strong>Importar memoria USB…</strong>.</p>
           </div>
-          <figure class="screenshot" id="captura-escaneo-usb">
-            <!-- Sustituir el marcador por una captura con la ruta img/scanncut-escaneo-usb.png. -->
-            <div class="screenshot-placeholder">
-              <span class="picture-icon" aria-hidden="true"></span>
-              <span>Captura pendiente</span>
-            </div>
-            <figcaption class="manual-caption">Paso Captura el escaneo, con el botón Escanear por cable USB y la vista previa del tapete delimitado.</figcaption>
-          </figure>
+          <div class="manual-figures manual-gallery">
+            <figure class="screenshot" id="captura-planilla-scanncut">
+              <a class="screenshot-link" href="img/scanncut-documento-borde-listo.PNG">
+                <img class="screenshot-image" src="img/scanncut-documento-borde-listo.PNG" width="1920" height="1048" alt="Editor de planillas con una hoja de ilustraciones rodeadas por contornos rojos." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">Planilla con bordes de corte generados, lista para imprimir.</figcaption>
+            </figure>
+            <figure class="screenshot" id="captura-inicio-scanncut">
+              <a class="screenshot-link" href="img/scanncut-homescreen.webp">
+                <img class="screenshot-image" src="img/scanncut-homescreen.webp" width="480" height="360" alt="Pantalla Inicio de una ScanNCut DX con los accesos Pattern, Scan y Retrieve Data." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">Pantalla Inicio de la ScanNCut DX. Déjala en esta pantalla antes de operar la máquina desde Sticky.</figcaption>
+            </figure>
+            <figure class="screenshot" id="captura-identificar-pagina">
+              <a class="screenshot-link" href="img/scanncut-identificar-pagina.PNG">
+                <img class="screenshot-image" src="img/scanncut-identificar-pagina.PNG" width="1120" height="780" alt="PrtSc N Cut con el selector de página a la izquierda y la vista previa de la planilla a la derecha." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">En Identifica la página, elige la página que ya colocaste en el tapete.</figcaption>
+            </figure>
+            <figure class="screenshot" id="captura-escaneo-usb">
+              <a class="screenshot-link" href="img/scanncut-escaneo-usb.png">
+                <img class="screenshot-image" src="img/scanncut-escaneo-usb.png" width="1120" height="780" alt="Paso Captura el escaneo con la hoja impresa dentro del rectángulo azul que delimita el tapete." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">PrtSc N Cut muestra el tapete escaneado por cable USB a 200 ppp.</figcaption>
+            </figure>
+          </div>
         </div>
 
         <div class="manual-section">
@@ -179,27 +197,23 @@
               <li>En <strong>Revisa la alineación</strong>, indica en <strong>Orientación</strong> cómo colocaste la hoja respecto a la página original. Si cambias la orientación, revisa de nuevo la coincidencia de los bordes.</li>
               <li>Elige <strong>Hoja completa</strong> para ajustar todos los contornos como un grupo. Usa <strong>Ángulo</strong> para corregir la inclinación y <strong>Mover X</strong> y <strong>Mover Y</strong> para ajustar la posición en milímetros.</li>
               <li>Si colocaste piezas sueltas en el tapete, elige <strong>Por recorte</strong>. Selecciona cada recorte en la vista previa, muévelo arrastrando o con las flechas y gíralo con el tirador circular o con <strong>Giro del recorte (°)</strong>.</li>
-              <li>Comprueba que las líneas rojas coincidan con las piezas impresas y queden dentro del área útil del tapete. Pulsa <strong>Guardar FCM…</strong>. Si la ScanNCut sigue conectada por USB, Sticky te ofrece enviarle el archivo. Antes de aceptar el envío, confirma que la máquina esté en <strong>Inicio</strong>.</li>
+              <li>Comprueba que los contornos coincidan con las piezas impresas y queden dentro del área útil del tapete. Pulsa <strong>Guardar FCM…</strong>. Si la ScanNCut sigue conectada por USB, Sticky te ofrece enviarle el archivo. Antes de aceptar el envío, confirma que la máquina esté en <strong>Inicio</strong>.</li>
             </ol>
             <p>Si imprimiste con marcas de registro, activa <strong>Mostrar guías de registro</strong> y haz coincidir las L celestes con las negras del escaneo. La marca doble identifica la esquina superior izquierda de la página original.</p>
             <p>Si los bordes coinciden en la vista previa y el corte físico sale desplazado, <a href="#calibrar-corte">calibra el corte</a> y vuelve a exportar el FCM.</p>
           </div>
           <div class="manual-figures">
             <figure class="screenshot" id="captura-alineacion-hoja">
-              <!-- Sustituir el marcador por una captura con la ruta img/scanncut-alineacion-hoja.png. -->
-              <div class="screenshot-placeholder">
-                <span class="picture-icon" aria-hidden="true"></span>
-                <span>Captura pendiente</span>
-              </div>
+              <a class="screenshot-link" href="img/scanncut-alineacion-hoja.png">
+                <img class="screenshot-image" src="img/scanncut-alineacion-hoja.png" width="1120" height="780" alt="Vista de alineación con todos los contornos en rojo y el modo Hoja completa seleccionado." loading="lazy">
+              </a>
               <figcaption class="manual-caption">Modo Hoja completa, con los contornos rojos superpuestos a la impresión y los controles de orientación, ángulo y posición.</figcaption>
             </figure>
             <figure class="screenshot" id="captura-alineacion-recorte">
-              <!-- Sustituir el marcador por una captura con la ruta img/scanncut-alineacion-recorte.png. -->
-              <div class="screenshot-placeholder">
-                <span class="picture-icon" aria-hidden="true"></span>
-                <span>Captura pendiente</span>
-              </div>
-              <figcaption class="manual-caption">Modo Por recorte, con una pieza seleccionada y el tirador circular para girarla.</figcaption>
+              <a class="screenshot-link" href="img/scanncut-alineacion-recorte.png">
+                <img class="screenshot-image" src="img/scanncut-alineacion-recorte.png" width="1120" height="780" alt="Modo Por recorte, con los contornos del recorte seleccionado en azul y un tirador circular sobre la selección." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">El modo Por recorte resalta la selección en azul. Usa el tirador circular para girarla.</figcaption>
             </figure>
           </div>
         </div>
@@ -211,19 +225,25 @@
               <li>Conecta la ScanNCut por USB. Carga el tapete Brother de 12 × 12 pulgadas con papel claro de descarte bien pegado y con el borde visible. Deja la máquina en <strong>Inicio</strong>.</li>
               <li>En el Editor de planillas, abre <strong>Configuración → Asistente de compensación ScanNCut…</strong> y pulsa <strong>Escanear tapete</strong>.</li>
               <li>Marca un rectángulo de al menos 55 × 55 mm sobre una zona libre del papel. Verifica que los tres cuadrados queden sobre el papel y que la ScanNCut esté en <strong>Inicio</strong>. Pulsa <strong>Enviar cortes de prueba</strong>.</li>
-              <li>En la ScanNCut, recupera el diseño desde la computadora y corta los tres cuadrados. Retira únicamente los cuadrados, conserva el resto del papel pegado, vuelve a cargar el tapete y regresa a <strong>Inicio</strong>.</li>
+              <li>En la ScanNCut, toca <a href="#captura-recuperar-datos"><strong>Recuperar datos</strong></a> (<em>Retrieve Data</em> en inglés), recupera el diseño desde la computadora y corta los tres cuadrados. Retira únicamente los cuadrados, conserva el resto del papel pegado, vuelve a cargar el tapete y regresa a <strong>Inicio</strong>.</li>
               <li>Con la ScanNCut de nuevo en <strong>Inicio</strong>, pulsa <strong>Escanear resultado</strong> en Sticky. Revisa el desfase calculado en milímetros entre los cortes previstos en rojo y los huecos medidos en verde. Pulsa <strong>Guardar compensación</strong>.</li>
             </ol>
             <p>Cuando el escaneo del trabajo se toma por cable USB desde PrtSc N Cut, Sticky aplica la compensación guardada al guardar el FCM. Puedes ajustar ambos valores en <strong>Configuración → Compensación manual ScanNCut…</strong> o ponerlos en <strong>0 mm</strong> para desactivarla.</p>
           </div>
-          <figure class="screenshot" id="captura-compensacion">
-            <!-- Sustituir el marcador por una captura con la ruta img/scanncut-compensacion.png. -->
-            <div class="screenshot-placeholder">
-              <span class="picture-icon" aria-hidden="true"></span>
-              <span>Captura pendiente</span>
-            </div>
-            <figcaption class="manual-caption">Resultado de la calibración, con los tres cortes de prueba y los valores de compensación horizontal y vertical.</figcaption>
-          </figure>
+          <div class="manual-figures">
+            <figure class="screenshot" id="captura-recuperar-datos">
+              <a class="screenshot-link" href="img/scanncut-retreive-data.PNG">
+                <img class="screenshot-image" src="img/scanncut-retreive-data.PNG" width="467" height="353" alt="Botón Retrieve Data marcado con un círculo rojo en la esquina inferior izquierda de la pantalla Inicio." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">Pulsa Recuperar datos en la ScanNCut para abrir el diseño de prueba enviado desde Sticky.</figcaption>
+            </figure>
+            <figure class="screenshot" id="captura-compensacion">
+              <a class="screenshot-link" href="img/scanncut-compensacion.png">
+                <img class="screenshot-image" src="img/scanncut-compensacion.png" width="686" height="649" alt="Asistente de compensación con tres cuadrados numerados y el botón Guardar compensación." loading="lazy">
+              </a>
+              <figcaption class="manual-caption">Resultado de la calibración. El rojo marca los cortes previstos, el verde los huecos medidos y arriba aparecen los valores de compensación.</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 

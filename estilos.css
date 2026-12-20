@@ -392,6 +392,19 @@ h1 {
   gap: 0.85rem;
 }
 
+.manual-section-wide {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.manual-gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+#scanncut .screenshot-image {
+  aspect-ratio: auto;
+}
+
 .manual-reminder {
   margin: 0.85rem clamp(0.85rem, 2vw, 1.2rem) 0;
   padding: 0.6rem 0.8rem;
@@ -506,7 +519,8 @@ h1 {
   .intro,
   .tool-list,
   .download,
-  .manual-section {
+  .manual-section,
+  .manual-gallery {
     grid-template-columns: minmax(0, 1fr);
   }
 
