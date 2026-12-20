@@ -150,6 +150,7 @@
 
       <section class="panel" id="scanncut" aria-labelledby="titulo-scanncut">
         <h2 class="panel-title" id="titulo-scanncut">Impresión y corte con ScanNCut</h2>
+        <p class="manual-reminder"><strong>Deja la ScanNCut en la pantalla Inicio antes de cada operación por USB desde Sticky.</strong> Compruébalo antes de cada escaneo, del envío del FCM y de cada paso de la calibración que use la máquina. Si recuperaste un diseño o hiciste un corte desde el panel de la ScanNCut, vuelve a <strong>Inicio</strong> antes de continuar en Sticky.</p>
         <div class="manual-section">
           <div class="manual-copy">
             <h3 id="escanear-tapete">Escanear el tapete por USB</h3>
@@ -157,9 +158,9 @@
               <li>Abre una planilla con el perfil <strong>Brother ScanNCut · 12 × 12 pulg.</strong>. <a href="#impresion-corte">Genera los bordes de corte</a> e imprime la página al 100&nbsp;% de escala.</li>
               <li>Pega la hoja impresa al tapete y cárgalo en una ScanNCut compatible con el escaneo por cable. Conecta la máquina al equipo por USB y déjala en la pantalla <strong>Inicio</strong>.</li>
               <li>En el Editor de planillas, abre <strong>Planilla → Crear FCM desde escaneo (PrtSc N Cut)…</strong>. En <strong>Identifica la página</strong>, selecciona la página impresa que pusiste en el tapete y pulsa <strong>Siguiente</strong>.</li>
-              <li>En <strong>Captura el escaneo</strong>, pulsa <strong>Escanear por cable USB…</strong>. Sticky muestra la captura a 200 ppp. Si el rectángulo no coincide con el área cuadriculada, pulsa <strong>Marcar tapete</strong> y arrastra para delimitarla. Pulsa <strong>Siguiente</strong>.</li>
+              <li>Con la ScanNCut en <strong>Inicio</strong>, pulsa <strong>Escanear por cable USB…</strong> en <strong>Captura el escaneo</strong>. Sticky muestra la captura a 200 ppp. Si el rectángulo no coincide con el área cuadriculada, pulsa <strong>Marcar tapete</strong> y arrastra para delimitarla. Pulsa <strong>Siguiente</strong>.</li>
             </ol>
-            <p>Si el escaneo se interrumpe, revisa la pantalla de la ScanNCut antes de volver a intentarlo. Si ya tienes un escaneo del tapete, puedes cargarlo con <strong>Abrir imagen…</strong> o <strong>Importar memoria USB…</strong>.</p>
+            <p>Si el escaneo se interrumpe, vuelve a <strong>Inicio</strong> en la ScanNCut antes de intentarlo de nuevo. Si ya tienes un escaneo del tapete, puedes cargarlo con <strong>Abrir imagen…</strong> o <strong>Importar memoria USB…</strong>.</p>
           </div>
           <figure class="screenshot" id="captura-escaneo-usb">
             <!-- Sustituir el marcador por una captura con la ruta img/scanncut-escaneo-usb.png. -->
@@ -178,7 +179,7 @@
               <li>En <strong>Revisa la alineación</strong>, indica en <strong>Orientación</strong> cómo colocaste la hoja respecto a la página original. Si cambias la orientación, revisa de nuevo la coincidencia de los bordes.</li>
               <li>Elige <strong>Hoja completa</strong> para ajustar todos los contornos como un grupo. Usa <strong>Ángulo</strong> para corregir la inclinación y <strong>Mover X</strong> y <strong>Mover Y</strong> para ajustar la posición en milímetros.</li>
               <li>Si colocaste piezas sueltas en el tapete, elige <strong>Por recorte</strong>. Selecciona cada recorte en la vista previa, muévelo arrastrando o con las flechas y gíralo con el tirador circular o con <strong>Giro del recorte (°)</strong>.</li>
-              <li>Comprueba que las líneas rojas coincidan con las piezas impresas y queden dentro del área útil del tapete. Pulsa <strong>Guardar FCM…</strong>. Si la ScanNCut sigue conectada por USB, Sticky te ofrece enviarle el archivo.</li>
+              <li>Comprueba que las líneas rojas coincidan con las piezas impresas y queden dentro del área útil del tapete. Pulsa <strong>Guardar FCM…</strong>. Si la ScanNCut sigue conectada por USB, Sticky te ofrece enviarle el archivo. Antes de aceptar el envío, confirma que la máquina esté en <strong>Inicio</strong>.</li>
             </ol>
             <p>Si imprimiste con marcas de registro, activa <strong>Mostrar guías de registro</strong> y haz coincidir las L celestes con las negras del escaneo. La marca doble identifica la esquina superior izquierda de la página original.</p>
             <p>Si los bordes coinciden en la vista previa y el corte físico sale desplazado, <a href="#calibrar-corte">calibra el corte</a> y vuelve a exportar el FCM.</p>
@@ -209,9 +210,9 @@
             <ol>
               <li>Conecta la ScanNCut por USB. Carga el tapete Brother de 12 × 12 pulgadas con papel claro de descarte bien pegado y con el borde visible. Deja la máquina en <strong>Inicio</strong>.</li>
               <li>En el Editor de planillas, abre <strong>Configuración → Asistente de compensación ScanNCut…</strong> y pulsa <strong>Escanear tapete</strong>.</li>
-              <li>Marca un rectángulo de al menos 55 × 55 mm sobre una zona libre del papel. Verifica que los tres cuadrados queden sobre el papel y pulsa <strong>Enviar cortes de prueba</strong>.</li>
+              <li>Marca un rectángulo de al menos 55 × 55 mm sobre una zona libre del papel. Verifica que los tres cuadrados queden sobre el papel y que la ScanNCut esté en <strong>Inicio</strong>. Pulsa <strong>Enviar cortes de prueba</strong>.</li>
               <li>En la ScanNCut, recupera el diseño desde la computadora y corta los tres cuadrados. Retira únicamente los cuadrados, conserva el resto del papel pegado, vuelve a cargar el tapete y regresa a <strong>Inicio</strong>.</li>
-              <li>En Sticky, pulsa <strong>Escanear resultado</strong>. Revisa el desfase calculado en milímetros entre los cortes previstos en rojo y los huecos medidos en verde. Pulsa <strong>Guardar compensación</strong>.</li>
+              <li>Con la ScanNCut de nuevo en <strong>Inicio</strong>, pulsa <strong>Escanear resultado</strong> en Sticky. Revisa el desfase calculado en milímetros entre los cortes previstos en rojo y los huecos medidos en verde. Pulsa <strong>Guardar compensación</strong>.</li>
             </ol>
             <p>Cuando el escaneo del trabajo se toma por cable USB desde PrtSc N Cut, Sticky aplica la compensación guardada al guardar el FCM. Puedes ajustar ambos valores en <strong>Configuración → Compensación manual ScanNCut…</strong> o ponerlos en <strong>0 mm</strong> para desactivarla.</p>
           </div>
