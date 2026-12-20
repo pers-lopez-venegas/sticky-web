@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conoce por qué nació Sticky y compara cómo Sticky y Brother CanvasWorkspace preparan contornos, planillas y archivos de corte para ScanNCut.">
+  <meta name="description" content="Compara Sticky 0.2.0 y Brother CanvasWorkspace para preparar planillas, escanear el tapete, alinear la impresión y calibrar el corte en ScanNCut.">
   <title>¿Por qué una alternativa a Brother CanvasWorkspace? · Sticky</title>
   <link rel="icon" href="img/sticky.ico" type="image/x-icon">
   <link rel="stylesheet" href="estilos.css">
@@ -36,10 +36,11 @@
 
     <main class="manual comparison" id="contenido" tabindex="-1">
       <h1>¿Por qué una alternativa a Brother CanvasWorkspace?</h1>
-      <p class="manual-intro">Sticky se centra en convertir imágenes en planillas listas para imprimir y cortar. Puedes usarlo junto con CanvasWorkspace y elegir la herramienta que mejor encaje en cada parte del trabajo.</p>
+      <p class="manual-intro">Sticky convierte imágenes en planillas listas para imprimir y cortar. En la versión 0.2.0 puedes escanear el tapete de una ScanNCut compatible por cable USB, alinear la hoja impresa y compensar el corte al exportar el FCM. Puedes combinar este flujo con CanvasWorkspace.</p>
       <div class="actions">
         <a href="#comparacion">Comparar por tarea</a>
         <a href="#juntos">Cómo usarlos juntos</a>
+        <a href="changelog.html#v0-2-0">Novedades de Sticky 0.2.0</a>
       </div>
 
       <section class="panel" id="origen" aria-labelledby="titulo-origen">
@@ -87,6 +88,18 @@
                 </td>
               </tr>
               <tr role="row">
+                <th scope="row" role="rowheader">Escanear el tapete</th>
+                <td role="cell">
+                  <span class="comparison-program" aria-hidden="true">Sticky</span>
+                  <p>Escanea a 200 ppp por cable USB con una ScanNCut compatible. El asistente PrtSc N Cut también permite abrir un escaneo guardado, importarlo desde una memoria USB o capturar la vista del tapete abierta en CanvasWorkspace.</p>
+                </td>
+                <td role="cell">
+                  <span class="comparison-program" aria-hidden="true">Brother CanvasWorkspace</span>
+                  <p>En los modelos compatibles, puedes escanear desde la pantalla de la ScanNCut y guardar una imagen JPG en una memoria USB. Luego puedes importar esa imagen en CanvasWorkspace.</p>
+                  <p class="comparison-source"><a href="https://support.brother.com/g/b/faqend.aspx?c=us&amp;faqid=faqh00000722_001&amp;lang=es&amp;prod=hf_cm650weus">Escanear a USB</a> · <a href="https://support.brother.com/g/b/faqend.aspx?c=us&amp;faqid=faqh00100928_000&amp;lang=es&amp;prod=hf_sdx225eus">Importar imágenes</a></p>
+                </td>
+              </tr>
+              <tr role="row">
                 <th scope="row" role="rowheader">Crear contornos de corte</th>
                 <td role="cell">
                   <span class="comparison-program" aria-hidden="true">Sticky</span>
@@ -126,12 +139,24 @@
                 <th scope="row" role="rowheader">Imprimir y cortar</th>
                 <td role="cell">
                   <span class="comparison-program" aria-hidden="true">Sticky</span>
-                  <p>Prepara un PDF para imprimir y exporta las líneas de corte por separado en SVG o FCM. Conserva el proyecto en STK para editar la planilla después.</p>
+                  <p>Prepara un PDF para imprimir y exporta los trazados por separado en SVG o FCM. En el asistente PrtSc N Cut puedes alinear el trabajo con el escaneo en modo <strong>Hoja completa</strong> o <strong>Por recorte</strong> antes de generar el FCM.</p>
                 </td>
                 <td role="cell">
                   <span class="comparison-program" aria-hidden="true">Brother CanvasWorkspace</span>
                   <p>Con <strong>Print to Cut</strong> activado, CanvasWorkspace genera marcas de registro que lee el escáner de las ScanNCut DX compatibles.</p>
                   <p class="comparison-source"><a href="https://download.brother.com/welcome/doch102099/CADXPRNTCUT1_snc3om01es.pdf#page=1">Guía oficial de Print to Cut</a></p>
+                </td>
+              </tr>
+              <tr role="row">
+                <th scope="row" role="rowheader">Corregir el desfase de corte</th>
+                <td role="cell">
+                  <span class="comparison-program" aria-hidden="true">Sticky</span>
+                  <p>El asistente de calibración usa cortes de prueba en un tapete Brother de 12 × 12 pulgadas para medir el desfase. Puedes aplicar una compensación horizontal y vertical en milímetros al exportar el FCM.</p>
+                </td>
+                <td role="cell">
+                  <span class="comparison-program" aria-hidden="true">Brother CanvasWorkspace</span>
+                  <p>En los modelos compatibles, Brother permite corregir la posición de escaneo y corte desde los ajustes de la propia ScanNCut.</p>
+                  <p class="comparison-source"><a href="https://support.brother.com/g/b/faqend.aspx?c=mx&amp;faqid=faqh00100475_001&amp;lang=es&amp;prod=hf_sdx225eus">Ajustar la posición de escaneo y corte</a></p>
                 </td>
               </tr>
               <tr role="row">
@@ -148,7 +173,7 @@
               </tr>
             </tbody>
           </table>
-          <p class="comparison-note">En Sticky, el envío por USB es local. La activación y la validación periódica de la licencia comercial requieren internet, al igual que servicios web como Pinterest.</p>
+          <p class="comparison-note">En Sticky, el escaneo y el envío por cable USB son locales. La activación y la validación periódica de la licencia comercial requieren internet, al igual que servicios web como Pinterest.</p>
         </div>
       </section>
 
@@ -158,8 +183,9 @@
           <div class="manual-copy">
             <ol>
               <li>En Sticky, importa las imágenes, crea los contornos y usa <strong>Repetir / crear copias</strong> o el acomodo compacto para preparar la planilla.</li>
-              <li>Guarda el STK para conservar la edición. Exporta el PDF si vas a imprimir y el FCM para llevar los trazados a ScanNCut.</li>
-              <li>Abre el FCM en CanvasWorkspace si quieres revisar los trazados o usar la transferencia inalámbrica de Brother. Para un flujo local, envía el FCM desde Sticky por USB o llévalo en una memoria compatible con tu máquina.</li>
+              <li>Guarda el proyecto editable como STK. Si vas a cortar una hoja impresa, imprime el PDF y captura el tapete desde Sticky o desde la vista de CanvasWorkspace.</li>
+              <li>Genera el FCM con los trazados. Para una hoja impresa, alinea la hoja completa o el recorte en PrtSc N Cut y aplica la compensación de calibración al exportar si necesitas corregir un desfase.</li>
+              <li>Abre el FCM en CanvasWorkspace para revisar los trazados o usar la transferencia inalámbrica de Brother. También puedes enviarlo desde Sticky por cable USB o llevarlo en una memoria compatible con tu máquina.</li>
             </ol>
             <p>Si vas a cortar una hoja impresa, conserva la escala y la posición entre la impresión y el archivo de corte.</p>
             <p><a href="documentacion.html#impresion-corte">Ver en el manual cómo preparar la impresión y el corte</a></p>
